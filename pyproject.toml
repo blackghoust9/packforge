@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "packforge"
+version = "0.4.0"
+description = "Gerador universal de pacotes multi-OS (.deb, .rpm, .AppImage, .flatpak, .snap, .dmg, .exe, .msi, .tar.gz, .zip) com assinatura digital, repositórios (APT/YUM/Homebrew/Winget/AUR/Scoop) e GUI"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+packforge = "packforge.cli:main"
+packforge-gui = "packforge.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
